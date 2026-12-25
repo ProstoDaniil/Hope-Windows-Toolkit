@@ -1,0 +1,32 @@
+# Third-party crates
+Rust runtime and dependencies retain their original licenses. License files are included in THIRD_PARTY_LICENSES/.
+
+- cfg-if 1.0.5 — MIT OR Apache-2.0
+- equivalent 1.0.3 — Apache-2.0 OR MIT
+- hashbrown 0.17.2 — MIT OR Apache-2.0
+- indexmap 2.15.0 — Apache-2.0 OR MIT
+- proc-macro2 1.0.107 — MIT OR Apache-2.0
+- quote 1.0.47 — MIT OR Apache-2.0
+- serde_core 1.0.230 — MIT OR Apache-2.0
+- serde_derive 1.0.230 — MIT OR Apache-2.0
+- serde_spanned 1.1.3 — MIT OR Apache-2.0
+- syn 3.0.10 — MIT OR Apache-2.0
+- toml 1.2.3+spec-1.1.0 — MIT OR Apache-2.0
+- toml_datetime 1.1.3+spec-1.1.0 — MIT OR Apache-2.0
+- toml_parser 1.1.7+spec-1.1.0 — MIT OR Apache-2.0
+- toml_writer 1.2.0+spec-1.1.0 — MIT OR Apache-2.0
+- unicode-ident 1.0.27 — (MIT OR Apache-2.0) AND Unicode-3.0
+- version_check 0.9.5 — MIT/Apache-2.0
+- windows-sys 0.59.0 — MIT OR Apache-2.0
+- windows-targets 0.52.6 — MIT OR Apache-2.0
+- windows_aarch64_gnullvm 0.52.6 — MIT OR Apache-2.0
+- windows_aarch64_msvc 0.52.6 — MIT OR Apache-2.0
+- windows_i686_gnu 0.52.6 — MIT OR Apache-2.0
+- windows_i686_gnullvm 0.52.6 — MIT OR Apache-2.0
+- windows_i686_msvc 0.52.6 — MIT OR Apache-2.0
+- windows_x86_64_gnu 0.52.6 — MIT OR Apache-2.0
+- windows_x86_64_gnullvm 0.52.6 — MIT OR Apache-2.0
+- windows_x86_64_msvc 0.52.6 — MIT OR Apache-2.0
+- winnow 1.0.5 — MIT
+- winreg 0.55.0 — MIT
+- winresource 0.1.34 — MIT
