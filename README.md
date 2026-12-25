@@ -5,6 +5,16 @@
 **Портативная утилита настройки и диагностики Windows 11 x64 на Rust.**  
 Никаких Python, .NET, WebView, установщика или фоновой службы. Скачайте архив выпуска, распакуйте и запускайте `HopeWindowsToolkit.exe` (в исходниках готовая локальная сборка находится в `dist/`). Бесплатный исходный код GPLv3.
 
+
+## Скриншоты / Screenshots
+
+Снимки нативного интерфейса 0.1.0 с демонстрационными показателями, без применения настроек. / Native 0.1.0 UI captured with demo data; no system changes applied.
+
+| Главная / Home | Приватность / Privacy |
+| --- | --- |
+| ![Главная](docs/screenshot-home.png) | ![Приватность](docs/screenshot-privacy.png) |
+| **Электропитание / Power** | **Расширенные / Advanced** |
+| ![Электропитание](docs/screenshot-power.png) | ![Расширенные](docs/screenshot-advanced.png) |
 ## Русский
 
 ### Как пользоваться
@@ -34,7 +44,7 @@
 - Microsoft: [powercfg](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options), [диагностика Windows](https://learn.microsoft.com/en-us/windows/configuration/configure-windows-diagnostic-data-in-your-organization), [Delivery Optimization](https://learn.microsoft.com/en-us/windows/deployment/do/waas-delivery-optimization-reference), [idle timeout](https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/disk-settings-disk-idle-timeout).
 
 ## English
-Portable native Windows 11 x64 setup and diagnostics utility. No installer or automatic system modifications. Choose categories and add individual settings to an explicit plan; confirm application. Machine settings require administrator. Each prior value is journaled before writing and the last batch can be reverted; cleanup is explicitly irreversible. Experimental boot and networking tweaks are isolated, never part of recommended presets, and no FPS or latency gain is promised. Security protections and Windows Update are not disabled. BCD changes refuse encrypted/unknown system volumes. Run `dist/HopeWindowsToolkit.exe`; build from source with `build.ps1` or `cargo build --release --locked` using Rust MSVC x64 and a Windows SDK. Original source licensed GPL-3.0-only; dependencies retain their respective licenses.
+Portable native Windows 11 x64 setup and diagnostics utility. No installer or automatic system modifications. Choose categories and add individual settings to an explicit plan; confirm application. Machine settings require administrator. Each prior value is journaled before writing and the last batch can be reverted; cleanup is explicitly irreversible. Experimental boot and networking tweaks are isolated, never part of recommended presets, and no FPS or latency gain is promised. Security protections and Windows Update are not disabled. BCD changes refuse encrypted/unknown system volumes. Download and extract the release ZIP, then run `HopeWindowsToolkit.exe`; build from source with `build.ps1` or `cargo build --release --locked` using Rust MSVC x64 and a Windows SDK. Original source licensed GPL-3.0-only; dependencies retain their respective licenses.
 
 Read-only CLI for diagnostics/testing: `HopeWindowsToolkit.exe --report report.txt audit` (audit/status/latency/power/cleanup). The cleanup report only estimates candidates, not deletes them. Reports are local; redact personal system details before sharing.
 
